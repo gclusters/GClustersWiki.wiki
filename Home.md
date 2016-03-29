@@ -1,7 +1,5 @@
 Welcome to the GClusters wiki!
 
-For the time being is a little bit empty, but hope sooner will be more interesting. 
+Here you can find the source code of the web application gclusters, http://gclusters.altervista.org
 
-Please come back to find new updates !
-
-
+It represent a searchable database of several parameters for galactic globular clusters, including bibliographics items and a lot of color-magnitude diagram as well.
